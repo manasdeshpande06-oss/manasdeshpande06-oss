@@ -30,7 +30,7 @@ A study platform for PDFs and YouTube lectures that answers with citations, refu
 - **67 passing pytest tests** covering cross-user and cross-document isolation, with CI on GitHub Actions
 - SM-2-style spaced-repetition flashcards and a 2-tier YouTube ingestion pipeline (captions, with Gemini video fallback)
 
-`Python` `FastAPI` `React` `PostgreSQL (pgvector)` `Gemini API` `LangGraph` `Docker` `GitHub Actions`
+`Python` `FastAPI` `React` `PostgreSQL (pgvector)` `Gemini API` `Docker` `GitHub Actions`
 
 ### [EV Guardian: AI-Powered Digital Twin for EV Predictive Maintenance](https://github.com/chaitru05/EV-Guardian)
 Predictive-maintenance system built on battery, motor, thermal, and vehicle telemetry.

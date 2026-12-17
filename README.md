@@ -50,10 +50,10 @@ Predictive-maintenance system built on battery, motor, thermal, and vehicle tele
 
 | Area | Tools |
 | --- | --- |
-| **Languages** | Python, SQL, JavaScript, TypeScript |
+| **Languages** | Python, SQL, JavaScript|
 | **Machine Learning** | Scikit-learn, XGBoost, Random Forest, Isolation Forest, LSTM, Time-Series |
-| **Generative AI & NLP** | Gemini API, Llama 3.2 / Ollama, RAG, Text-to-SQL, pgvector, FAISS, Sentence Transformers, LangGraph |
-| **Backend & Frontend** | FastAPI, REST APIs, SSE, Pydantic, SQLAlchemy, React, Next.js, Node.js |
+| **Generative AI & NLP** | Gemini API, Llama 3.2 / Ollama, RAG, Text-to-SQL, pgvector, FAISS, Sentence Transformers|
+| **Backend & Frontend** | FastAPI, REST APIs, SSE, Pydantic,React, Next.js |
 | **Data & BI** | Pandas, NumPy, Matplotlib, Plotly, Power BI, Excel |
 | **Databases** | PostgreSQL (Neon, pgvector), MySQL, MongoDB |
 | **Tools & Deployment** | Git, GitHub Actions, Docker, Render, Vercel, pytest |

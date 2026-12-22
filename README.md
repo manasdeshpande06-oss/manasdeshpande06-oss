@@ -15,7 +15,7 @@ I design, build, and deploy AI products, from retrieval pipelines and evaluation
 Ask business questions in plain English and get answers with no manual SQL. Each query is routed across 4 intent paths (data, document, hybrid, ambiguous).
 
 - **98% Recall@5** (MRR 0.975) and **96.7% LLM-judged answer correctness** on 30 policy questions across 4 documents
-- **100% intent-routing accuracy (110/110)**, including 40 unseen questions
+- **95% intent-routing accuracy (110/110)**, including 40 unseen questions
 - Per-user isolation with **PostgreSQL Row-Level Security**, session auth with CSRF protection, and an **80-test** automated suite
 - Supports CSV uploads up to 10 MB, 100,000 rows, and 100 columns
 
@@ -24,7 +24,7 @@ Ask business questions in plain English and get answers with no manual SQL. Each
 ### [LearnSphere: Grounded RAG & Active Recall Platform](https://github.com/manasdeshpande06-oss/learnsphere) · [Live Demo](https://learnsphereai-app.vercel.app)
 A study platform for PDFs and YouTube lectures that answers with citations, refuses when the sources don't support an answer, and turns your material into spaced-repetition flashcards.
 
-- **100% Recall@5, 0.89 MRR@5, and 93.3% faithfulness & citation accuracy** on a 30-query evaluation suite
+- **97% Recall@5, 0.89 MRR@5, and 93.3% faithfulness & citation accuracy** on a 30-query evaluation suite
 - Page- and timestamp-aware chunking, **pgvector** retrieval, and token streaming over **SSE**
 - Runs within a **512 MB RAM / 0.1 CPU** free tier using batched Gemini embeddings and 25 MB / 150-page upload guards
 - **67 passing pytest tests** covering cross-user and cross-document isolation, with CI on GitHub Actions
